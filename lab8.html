@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript can Change HTML</h2>
+<p id="p1">Chennai </p>
+
+<script>
+document.getElementById("p1").innerHTML = "Hi I have changed now";
+</script>
+
+<p>The paragraph above was changed by a script.</p> 
+
+</body> 
+</html>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript HTML DOM</h2>
+<img id="image" src="tree.jpeg" width="120" height="100">
+
+<script>
+document.getElementById("image").src = "landscape.jpeg";
+</script>
+
+<p>The original image was tree.jpg, but it was changed to landscape.jpg</p>
+
+</body>
+</html>
